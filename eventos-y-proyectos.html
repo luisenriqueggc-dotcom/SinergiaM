@@ -634,6 +634,71 @@
       }
       .footer-links{justify-content:center}
     }
+
+    .calendar-feature {
+  min-height: 100%;
+  padding: clamp(26px, 4vw, 42px);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 22px;
+}
+
+.calendar-feature-date {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: flex-start;
+  width: fit-content;
+  padding: 14px 20px;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, .12);
+  border: 1px solid rgba(255, 255, 255, .16);
+}
+
+.calendar-feature-date strong {
+  font-size: 1.25rem;
+}
+
+.calendar-feature-date span {
+  color: var(--text-soft);
+}
+
+.calendar-feature h3 {
+  margin: 0 0 8px;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(2rem, 3.2vw, 3rem);
+  line-height: 1;
+}
+
+.calendar-feature p {
+  margin: 0;
+  color: var(--text-soft);
+}
+
+.calendar-feature-details {
+  display: grid;
+  gap: 12px;
+}
+
+.calendar-feature-details strong {
+  display: block;
+  margin-bottom: 2px;
+}
+
+.calendar-feature-details span {
+  color: var(--text-soft);
+}
+
+.calendar-feature .btn {
+  width: fit-content;
+  margin-top: 4px;
+}
+
+@media (max-width: 760px) {
+  .calendar-feature .btn {
+    width: 100%;
+  }
+}
   </style>
 </head>
 <body>
@@ -715,12 +780,41 @@
       </div>
     </div>
     
-        <div class="panel calendar-board" id="calendar-events">
-          <article class="calendar-event">
-            <div class="calendar-date">
-              <strong>08</strong>
-              <span>Mar</span>
-            </div>
+        <article class="panel calendar-feature">
+  <div class="calendar-feature-date">
+    <strong>19 de diciembre</strong>
+    <span>Sábado · 14:30 horas</span>
+  </div>
+
+  <div>
+    <div class="label">Próximo evento</div>
+    <h3>Entrega comunitaria</h3>
+    <p>
+      Ropa y otros artículos de segunda mano, en buen estado,
+      para mujeres, niñas y niños.
+    </p>
+  </div>
+
+  <div class="calendar-feature-details">
+    <div>
+      <strong>¿Dónde?</strong>
+      <span>Kiosco del pueblo de Santa María Ahuacatitlán, Cuernavaca, Morelos.</span>
+    </div>
+    <div>
+      <strong>¿Cómo participas?</strong>
+      <span>Haz tu prerregistro y recibe tus boletos en la mesa de registro. Un boleto equivale a un artículo.</span>
+    </div>
+  </div>
+
+  <a
+    class="btn btn-primary"
+    href="https://forms.gle/QCoSdxXisKTC3B926"
+    target="_blank"
+    rel="noopener"
+  >
+    Prerregistrarme
+  </a>
+</article>
             <div class="calendar-info">
               <strong>Empowerbeat · 1ª edición</strong>
               <span>Actividad presencial · 2025</span>
@@ -928,7 +1022,7 @@
       }
     }
 
-    loadCalendarEvents();
+    // loadCalendarEvents();
   </script>
 </body>
 </html>
